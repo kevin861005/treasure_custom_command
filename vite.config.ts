@@ -4,6 +4,7 @@
   import path from 'path';
 
   export default defineConfig({
+    base: '/treasure_custom_command/',
     plugins: [react()],
     resolve: {
       extensions: ['.js', '.jsx', '.ts', '.tsx', '.json'],
